@@ -114,15 +114,25 @@ Figures 12-19: This string of Figures show the overall code that ran the motors 
 Figure 20: This snippet shows the code added to turn off the motors if the distance sensed by the sensor is less than 10 cm. 
 We also added codes in each of the sections for direction: f, b, r, l that were a group of if statements that set the motor speed to a certain speed number based on the input from the user of low, medium, or high speed. I will include these snippets below. 
  
+![image](https://github.com/user-attachments/assets/2a8885da-f2e2-4654-8fe1-2f291ecb070d)
+
+
 Figure 21: Figure 21 shows the code snippet added to run the motors at a certain speed value based on user input if the chosen direction was forward (‘f’).
+
+![image](https://github.com/user-attachments/assets/1a1d9a5c-eac1-4844-a0c5-2c9690481d81)
 
  
 Figure 22: Figure 22 shows the code snippet for running the motor backwards (‘b’) at a set value of speed based on the user input of low, medium, or high. 
+
+![image](https://github.com/user-attachments/assets/62dbe4ec-de74-4c92-b800-4ed72e7fed81)
 
  
 Figure 23: Figure 23 shows the code snippet for running the motor right (‘r’) at a set value of speed based on the user input of low, medium, or high. 
 
  
+![image](https://github.com/user-attachments/assets/f7453c9f-0d27-490e-9aa8-32e7c8648948)
+
+
 Figure 24: Figure 24 shows the code snippet for running the motor left (‘l’) at a set value of speed based on the user input of low, medium, or high. 
 
 Also, the resolution of the ultrasonic sensor is in the hundredths place value and our sensor was precise, only being off by around 1-2mm.  
