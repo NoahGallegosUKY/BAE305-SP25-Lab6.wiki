@@ -91,6 +91,15 @@ For the first circuit, since the instructor was provided proof of the circuit wo
 For the second circuit, the full circuit code will be shown below along with the described changes to the code. 
  
  
+![image](https://github.com/user-attachments/assets/c1211299-d3fa-41ac-a28f-b574c91454c4)
+![image](https://github.com/user-attachments/assets/ba5e9efd-e7ba-4402-a128-f0c8dde6f407)
+![image](https://github.com/user-attachments/assets/444df3ea-b7e0-4a35-b686-2d82c3ec72b2)
+![image](https://github.com/user-attachments/assets/f29e76b3-a40b-4cff-a3c4-0693c16b37fa)
+![image](https://github.com/user-attachments/assets/227a5cd1-4ec6-4d17-8dcf-acb5e6b77b1f)
+![image](https://github.com/user-attachments/assets/21eab110-9b7d-49ce-87fb-180ecd34cfe3)
+![image](https://github.com/user-attachments/assets/c2e0efd0-bf0b-4db8-8e40-3735fc0ce96f)
+![image](https://github.com/user-attachments/assets/1990f518-8759-409e-b8e3-b2109b0300bb)
+
  
  
  
@@ -98,6 +107,8 @@ For the second circuit, the full circuit code will be shown below along with the
  
  
 Figures 12-19: This string of Figures show the overall code that ran the motors at different speeds along with different directions. The portion of code that we added ourselves includes the code that checks the distance from the ultrasonic sensor to the object, and turns off the motors if the distance is less than 10 cm. This code snippet is shown below. 
+
+![image](https://github.com/user-attachments/assets/1c2cb130-a046-497f-a44a-6bbaeffa2594)
 
  
 Figure 20: This snippet shows the code added to turn off the motors if the distance sensed by the sensor is less than 10 cm. 
